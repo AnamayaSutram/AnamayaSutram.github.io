@@ -1047,6 +1047,20 @@ p, li, span, a, div, h1, h2, h3, h4, h5, h6 {
   color: var(--color-purple);
 }
 
+/* Testimonials page grid */
+.testimonials-page-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 28px;
+}
+
+@media (max-width: 768px) {
+  .testimonials-page-grid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}
+
 /* Testimonials Carousel */
 .testimonial-card {
   max-width: 760px;
@@ -1086,8 +1100,17 @@ p, li, span, a, div, h1, h2, h3, h4, h5, h6 {
 .slider-controls {
   display: flex;
   justify-content: center;
+  align-items: center;
   gap: 16px;
   margin-top: 28px;
+}
+
+.testimonial-counter {
+  font-size: 0.85rem;
+  color: var(--color-muted);
+  font-weight: 600;
+  min-width: 36px;
+  text-align: center;
 }
 
 .slider-btn {
