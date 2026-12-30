@@ -11,21 +11,6 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
-  // 2. Accordion Functionality for FAQs
-  const accordionHeaders = document.querySelectorAll('.accordion-header');
-  accordionHeaders.forEach(header => {
-    header.addEventListener('click', () => {
-      const item = header.parentElement;
-      const isActive = item.classList.contains('active');
-
-      document.querySelectorAll('.accordion-item').forEach(i => i.classList.remove('active'));
-
-      if (!isActive) {
-        item.classList.add('active');
-      }
-    });
-  });
-
   // 3. Registration / Enquiry Modal
   const modalOverlay = document.getElementById('registrationModal');
   const closeModalBtn = document.getElementById('closeModal');
