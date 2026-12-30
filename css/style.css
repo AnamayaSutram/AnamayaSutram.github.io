@@ -1218,7 +1218,7 @@ p, li, span, a, div, h1, h2, h3, h4, h5, h6 {
 /* FAQ Accordion */
 .accordion {
   max-width: 800px;
-  margin: 0 auto;
+  margin: 24px auto 0;
   display: flex;
   flex-direction: column;
   gap: 12px;
@@ -1232,7 +1232,27 @@ p, li, span, a, div, h1, h2, h3, h4, h5, h6 {
   }
 }
 
+.faq-group {
+  border: 1px solid rgba(184, 142, 75, 0.2);
+  border-radius: 12px;
+  background: var(--color-ivory);
+}
+
+.faq-group h2.geometry-quote {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  margin: 0;
+}
+
+.faq-group > summary .accordion-icon {
+  color: var(--color-gold);
+  font-size: 0.9rem;
+}
+
 .accordion-item {
+  margin: 0 12px 12px;
   background: #ffffff;
   border-radius: 12px;
   border: 1.5px solid rgba(184, 142, 75, 0.2);
@@ -1270,6 +1290,7 @@ p, li, span, a, div, h1, h2, h3, h4, h5, h6 {
   margin-left: 12px;
 }
 
+.faq-group[open] > summary .accordion-icon,
 .accordion-item[open] .accordion-icon {
   transform: rotate(180deg);
 }
