@@ -166,6 +166,20 @@ p, li, span, a, div, h1, h2, h3, h4, h5, h6 {
   flex-direction: column;
   align-items: flex-start;
   text-decoration: none;
+  --logo-size: clamp(40px, 6vw, 52px);
+  position: relative;
+  padding-left: calc(var(--logo-size) + 8px);
+}
+
+.nav-brand-screenshot::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: var(--logo-size);
+  height: var(--logo-size);
+  background: url("../favicon.png") center / contain no-repeat;
 }
 
 .nav-brand-title {
@@ -920,13 +934,8 @@ p, li, span, a, div, h1, h2, h3, h4, h5, h6 {
   flex-direction: column;
   align-items: center;
   gap: 6px;
-  transition: all 0.3s ease;
 }
 
-.approach-card:hover {
-  border-color: var(--color-gold);
-  box-shadow: 0 4px 16px rgba(184, 142, 75, 0.12);
-}
 
 .approach-icon {
   font-size: 2rem;
