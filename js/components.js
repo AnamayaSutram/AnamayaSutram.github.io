@@ -14,6 +14,7 @@ function renderHeader() {
         <ul class="nav-links">
           <li><a href="index.html" class="nav-link ${getCurrentPage() === 'index' ? 'active' : ''}">Home</a></li>
           <li><a href="about.html" class="nav-link ${getCurrentPage() === 'about' ? 'active' : ''}">About</a></li>
+          <li><a href="instructor.html" class="nav-link ${getCurrentPage() === 'instructor' ? 'active' : ''}">Meet the Instructor</a></li>
           <li><a href="resources.html" class="nav-link ${getCurrentPage() === 'resources' ? 'active' : ''}">Resources</a></li>
           <li><a href="index.html#testimonials" class="nav-link ${getCurrentPage() === 'testimonials' ? 'active' : ''}">Testimonials</a></li>
           <li><a href="faq.html" class="nav-link ${getCurrentPage() === 'faq' ? 'active' : ''}">FAQs</a></li>
@@ -47,6 +48,7 @@ function renderHeader() {
       <ul class="mobile-nav-links">
         <li><a href="index.html">Home</a></li>
         <li><a href="about.html">About</a></li>
+        <li><a href="instructor.html">Meet the Instructor</a></li>
         <li><a href="resources.html">Resources</a></li>
         <li><a href="index.html#testimonials">Testimonials</a></li>
         <li><a href="faq.html">FAQs</a></li>
@@ -102,6 +104,7 @@ function getCurrentPage() {
   const path = window.location.pathname;
   if (path.includes('index')) return 'index';
   if (path.includes('about')) return 'about';
+  if (path.includes('instructor')) return 'instructor';
   if (path.includes('resources')) return 'resources';
   if (path.includes('testimonials')) return 'testimonials';
   if (path.includes('faq')) return 'faq';
