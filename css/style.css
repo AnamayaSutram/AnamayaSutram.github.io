@@ -1776,3 +1776,37 @@ footer {
   height: 18px;
   fill: currentColor;
 }
+
+.analytics-settings {
+  background: none;
+  border: none;
+  color: var(--color-purple);
+  font: inherit;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.analytics-choice {
+  position: fixed;
+  inset: auto 12px 12px;
+  z-index: 2000;
+  margin: auto;
+  max-width: 520px;
+  padding: 16px 20px;
+  background: white;
+  color: #382939;
+  border-radius: 12px;
+  box-shadow: 0 3px 24px #34182c30;
+  font-size: 0.95rem;
+}
+
+.analytics-choice button {
+  margin: 10px 8px 0 0;
+  padding: 10px 18px;
+  background: var(--color-purple);
+  color: white;
+  border: 0;
+  border-radius: 24px;
+  font: inherit;
+  cursor: pointer;
+}
