@@ -1060,7 +1060,9 @@ p, li, span, a, div, h1, h2, h3, h4, h5, h6 {
 .testimonials-page-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  gap: 28px;
+  max-width: 1000px;
+  margin: 0 auto;
+  gap: 20px;
 }
 
 @media (max-width: 768px) {
@@ -1072,38 +1074,60 @@ p, li, span, a, div, h1, h2, h3, h4, h5, h6 {
 
 /* Testimonials Carousel */
 .testimonial-card {
-  max-width: 760px;
+  max-width: 660px;
   margin: 0 auto;
   background: #ffffff;
-  border-radius: 24px;
-  padding: 44px;
+  border-radius: 18px;
+  padding: 24px 28px;
   box-shadow: var(--shadow-sm);
   text-align: center;
   border: 1.5px solid rgba(184, 142, 75, 0.2);
 }
 
 .quote-text {
-  font-size: 1.1rem;
+  font-size: 1rem;
   font-style: italic;
   color: var(--color-midnight);
-  margin: 20px 0;
-  line-height: 1.7;
+  margin: 12px 0;
+  line-height: 1.55;
 }
 
-.user-bio {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 16px;
+.testimonials-page-grid .testimonial-card {
+  margin: 0;
+  max-width: none;
   text-align: left;
-  color: var(--color-midnight);
 }
 
-.user-avatar {
-  width: 54px;
-  height: 54px;
-  border-radius: 50%;
-  object-fit: cover;
+.testimonial-card {
+  display: flex;
+  flex-direction: column;
+  overflow-wrap: anywhere;
+  background: linear-gradient(155deg, var(--color-ivory), white 65%);
+}
+
+.testimonial-card::before {
+  content: "“";
+  color: var(--color-gold);
+  font: 3.5rem/0.5 var(--font-brand);
+  height: 14px;
+  margin-top: 6px;
+}
+
+.testimonial-card figcaption {
+  margin-top: auto;
+  padding-top: 10px;
+  border-top: 1px solid #b88e4b40;
+  color: var(--color-purple);
+  font-size: 0.94rem;
+  font-weight: 600;
+}
+
+.story-date {
+  display: block;
+  margin-top: 4px;
+  color: var(--color-muted);
+  font-size: 0.82rem;
+  font-weight: 400;
 }
 
 .slider-controls {
@@ -1479,7 +1503,7 @@ footer {
 
   /* --- Testimonial card --- */
   .testimonial-card {
-    padding: 28px 20px;
+    padding: 18px 16px;
   }
 
   /* --- Accordion --- */

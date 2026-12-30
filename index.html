@@ -333,30 +333,7 @@
         <h2 class="gold-section-title" style="margin-top: 4px;">Stories of Transformation</h2>
       </div>
 
-      <div class="testimonial-card">
-        <p class="quote-text" id="testimonialQuote">
-          "For a long time, my knees felt quite stiff and bending them was difficult. With regular practice and Mamta's
-          patient guidance, I can now bend my knees much more comfortably and sit in Sukhasana. I have also felt more
-          energetic after the sessions. What I appreciate most is the simple explanation of each practice and the
-          caring, supportive approach throughout.”
-        </p>
-        <div class="user-bio">
-          <img src="doodles/vrksasana_gold.png" alt="User avatar" class="user-avatar" id="testimonialAvatar">
-          <div>
-            <h4 style="font-family: var(--font-heading); font-size: 1.2rem; color: var(--color-purple);"
-              id="testimonialName">Aparna K.</h4>
-            <div style="font-size: 0.8rem; color: var(--color-muted);" id="testimonialRole">Mumbai</div>
-            <div style="font-size: 0.75rem; color: var(--color-gold); font-weight: 600;" id="testimonialBatch">Attended:
-              Sandhi Prana</div>
-          </div>
-        </div>
-      </div>
-
-      <div class="slider-controls">
-        <button onclick="prevTestimonial()" class="slider-btn">‹</button>
-        <span class="testimonial-counter" id="testimonialCounter">1 / 4</span>
-        <button onclick="nextTestimonial()" class="slider-btn">›</button>
-      </div>
+      <div data-stories="slider" aria-live="polite" class="text-center">Loading stories…</div>
 
       <div class="text-center" style="margin-top: 16px;">
         <a href="testimonials.html" class="btn btn-gold-outline" style="font-size: 0.8rem; padding: 8px 20px;">View All Stories →</a>
@@ -552,6 +529,7 @@
   </div>
 
   <script src="js/analytics.js"></script>
+  <script src="js/testimonials.js"></script>
   <script src="js/main.js"></script>
 </body>
 
